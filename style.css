@@ -1,0 +1,53 @@
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  background: #e8f1f8;
+  color: #1a2a3a;
+  margin: 0;
+  padding: 24px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);   /* 3 columns = the grid */
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.cell:hover { background: #d6e6f2; }
+.cell.win   { background: #ffe08a; }   /* highlights the winning row */
+
+/* Husky pictures on the board */
+.cell img {
+  width: 80%;
+  image-rendering: pixelated;   /* keeps pixel art sharp instead of blurry */
+}
+
+#status { font-size: 1.4rem; }
+
+/* Small husky next to the "turn" text */
+#status img {
+  height: 32px;
+  vertical-align: middle;
+  image-rendering: pixelated;
+}
+
+#restart {
+  font-size: 1rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2b6cb0;
+  color: white;
+  cursor: pointer;
+}
