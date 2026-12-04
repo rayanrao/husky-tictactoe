@@ -7,9 +7,53 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>🐾 Husky Tic Tac Toe</h1>  <p id="status"></p>
-  <div id="board"></div>
-  <button id="restart">Play again</button>
+  <h1>Husky Tic Tac Toe</h1>
+
+  <!-- Shown when logged OUT -->
+  <section id="auth" hidden>
+    <form id="auth-form">
+      <label>
+        Username
+        <input id="username" autocomplete="username" required>
+      </label>
+      <label>
+        Password
+        <input id="password" type="password" autocomplete="current-password" required>
+      </label>
+      <div class="auth-buttons">
+        <button type="submit" id="login-btn">Log in</button>
+        <button type="button" id="signup-btn" class="secondary">Sign up</button>
+      </div>
+      <p id="auth-message"></p>
+      <p class="hint">New here? Pick a username (3–20 letters, numbers or _) and a password (8+ characters), then click Sign up.</p>
+    </form>
+  </section>
+
+  <!-- Shown when logged IN -->
+  <section id="app" hidden>
+    <div id="account">
+      <span id="user-name"></span>
+      <button id="logout-btn" class="secondary">Log out</button>
+    </div>
+
+    <p id="status"></p>
+
+    <div id="scoreboard">
+      <span><img src="husky-sitting.png" alt=""> Gray: <b id="score-p1">0</b></span>
+      <span>Ties: <b id="score-ties">0</b></span>
+      <span><img src="husky-red.png" alt=""> Red: <b id="score-p2">0</b></span>
+    </div>
+    <p id="note"></p>
+
+    <div id="board"></div>
+    <button id="restart">Play again</button>
+
+    <section id="history-section">
+      <h2>Your recent games</h2>
+      <ol id="history"></ol>
+    </section>
+  </section>
+
   <script src="script.js"></script>
 </body>
 </html>
